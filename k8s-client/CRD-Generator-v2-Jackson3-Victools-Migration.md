@@ -38,8 +38,8 @@ flowchart TD
         D2 --> E2["Kubernetes JSONSchemaProps"]
     end
 
-    style B1 fill:#f4cccc
-    style B2 fill:#d4edda
+    style B1 fill:#f4cccc,color:#000
+    style B2 fill:#d4edda,color:#000
 ```
 
 ### Key difference
@@ -82,9 +82,9 @@ flowchart LR
 
     A -.->|"replaced by"| D
     B -.->|"replaced by"| E
-    style A fill:#f4cccc
-    style B fill:#f4cccc
-    style C fill:#f4cccc
+    style A fill:#f4cccc,color:#000
+    style B fill:#f4cccc,color:#000
+    style C fill:#f4cccc,color:#000
 ```
 
 **Files changed:**
